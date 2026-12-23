@@ -1,0 +1,16 @@
+Package: com.binglan.kongzhidiy
+Name: CCPrimeX
+Section: Tweaks
+Maintainer: binglan
+Author: binglan
+Description: 控制中心免挂载纯净无授权版
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 9.9.9
+Installed-Size: 3780
+Filename: debs/CCPrimeX-RootHide.deb
+Size: 505696
+MD5sum: 724595bc81afeda05e221bc8d29b0c72
+SHA1: eb65d4d78ba155de4ab3240220508aee5fa97bf0
+SHA256: c02987fca4a227670ee49455ce86c4e03fac8671ba57ae56e597d657237f7655
+
