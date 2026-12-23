@@ -1,0 +1,20 @@
+Origin: wen6g
+Label: wen6g
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: wen6g APT Repository
+NotAutomatic: No
+Date: Thu, 24 Dec 2026 00:40:56 +0800
+
+MD5Sum:
+ 3d2c0be3f62bcd8828b8666c90a5fd8a 515 Packages
+ 7538adbc440abb4382a93d87e2e71deb 432 Packages.gz
+SHA1:
+ cb5b02ee9481d011a41eaa8dbc805855d75df1d3 515 Packages
+ df0e124a76c3a8962b3ca84b3a0634f51426aa8f 432 Packages.gz
+SHA256:
+ 4118928b154dad59a49d9d8c0262f10cde34478296cf06b4f7339e1e8b5ea4f5 515 Packages
+ 995013c82a2fd99cded811ef353814df45f04068ec1c1fd4bee1f846f45ca572 432 Packages.gz
